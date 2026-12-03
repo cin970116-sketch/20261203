@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Floating Platforms - p5.js + Three.js</title>
+  <style>
+    /* 消除邊距、隱藏捲軸並禁止選取文字影響滑鼠拖曳 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #BFE6FF;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+    }
+    /* 確保畫布填滿整個視窗 */
+    canvas { display: block; }
+  </style>
+  <!-- 引入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <!-- 引入 Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <!-- 先載入 scene.js 建立 3D 場景與物件函式 -->
+  <script src="scene.js"></script>
+  <!-- 再載入 sketch.js 執行 p5.js 主迴圈與滑鼠控制 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
